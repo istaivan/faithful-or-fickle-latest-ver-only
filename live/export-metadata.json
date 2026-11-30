@@ -1,0 +1,16 @@
+{
+  "name": "Faithful Or Fickle v11.50",
+  "revisionLabel": "v11.50 run mastery stars (kernel: lives+service). Manor Mana wiring fix: the upper-left Manor Mana bar is now driven by the same manorMana economy as the lower-right gold-standard indicator 2014 both fill fraction and value-over-max numeral track manorMana/manorManaMax in realtime (it had been mistakenly wired to the player spell-mana value), while keeping its light-blue appearance. Retains lives cleanly inside the ledger, crushable rubble bricks, organic survivable liquids, nine lives, the road deeps and heights, sealed vaults, brick-bomb swipes and the fantastic-beast menagerie",
+  "description": "Create an itch.io game jam Metroidvania (Familiar) spanning the late 1400s to early 1900s AD, with a darkly funny, European/British-humor tone inspired by Blackadder. The player controls a “Familiar” (usually the lord’s consort; sometimes a warlock replaces the witch) who can mostly act independently, but is occasionally briefly mind-grabbed by the witch/warlock to force specific actions. The familiar can stretch to reach new areas, use era-appropriate household/occult magic to interact with the world, and survive horror encounters while progressing through connected areas via exploration, traversal, and backtracking.",
+  "mode": "Universal",
+  "exportDate": "2026-06-13T19:22:25.542Z",
+  "rosebudBuiltInSplash": {
+    "present": true,
+    "version": 1
+  },
+  "assetCount": 84,
+  "assetTypes": [
+    "audio",
+    "image"
+  ]
+}

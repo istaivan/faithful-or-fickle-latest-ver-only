@@ -1,0 +1,7 @@
+﻿L3
+module=FaithfulOrFickle
+dll=D:\DPS Phaser PRojects\Faithful Or Fickle June 2026\ue5\Binaries\Win64\UnrealEditor-FaithfulOrFickle.dll
+built=2026-09-16 17:44:54Z
+engine=C:\Program Files\Epic Games\UE_5.8
+config=Development
+platform=Win64

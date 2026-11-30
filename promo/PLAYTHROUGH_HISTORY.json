@@ -1,0 +1,92 @@
+{
+  "schema": "dps-playthrough-history/v1",
+  "game": "Faithful or Fickle",
+  "takes": [
+    {
+      "recordedAt": "2026-11-23T07:56:28.079Z",
+      "version": "12.24",
+      "takeN": 1,
+      "durationSec": 300,
+      "mb16": 36.1,
+      "mb43": 36.09,
+      "storeArtCount": 45,
+      "packStatus": "PACK PASS",
+      "takeSeed": "#CC3E3886",
+      "runSeed": "#52094137",
+      "tracks": [
+        "assets/music/bgm13.mp3",
+        "assets/music/bgm21.mp3",
+        "assets/music/bgm12.mp3",
+        "assets/music/bgm04.mp3",
+        "assets/music/bgm22.mp3",
+        "assets/music/bgm05.mp3",
+        "assets/music/bgm08.mp3",
+        "assets/music/bgm09.mp3",
+        "assets/music/bgm11.mp3",
+        "assets/music/titlebgm.mp3",
+        "assets/music/bgm10.mp3",
+        "assets/music/hiscore.mp3"
+      ],
+      "branches": [
+        "medieval_mothgoblet",
+        "rooftops_service",
+        "tudor_possession",
+        "enlightenment_map",
+        "false_exo_deep",
+        "false_exo_height",
+        "victorian_blackmire",
+        "exterior_overworld",
+        "mastery_completion"
+      ],
+      "mp4_16x9": "FaithfulOrFickle_Gameplay v12.24 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "FaithfulOrFickle_Gameplay v12.24 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\Faithful or Fickle latest-ver-only\\_out\\storeart-v12_24-1795420577082\\contact_sheet.jpg",
+      "musicHud": "#music-hud 12/12 synced (12/32 MP3s + v12.24 sliders)",
+      "visualInspection": "VERIFIED PASS — Contact sheet (19 tiles) + 3 full-res stills inspected: 4 Eras (1455->1908 AD), Master Possession, Claw Combos/Spells (Root Bell, Ash Star, Moth Veil), Twin False Realms, Secret Walls, Top-20, Cascading Title, Field Lessons, Command Ref, crisp #music-hud 12/12.",
+      "notes": "Utility v0.19 (metroidvania_stretch): All 4 Historical Eras (Medieval->Victorian) + Twin False Realms (False Exo-Deep Abyss Crown + False Exo-Height Empyrean Sigil) + Master Possession + Estate Map + Run Mastery Completion · score=1,627,918 · claws=732 · spells=250."
+    },
+    {
+      "recordedAt": "2026-11-24T01:16:46.655Z",
+      "version": "12.30",
+      "takeN": 1,
+      "durationSec": 300,
+      "mb16": 36.82,
+      "mb43": 36.91,
+      "storeArtCount": 45,
+      "packStatus": "PACK PASS",
+      "takeSeed": "#589B84B5",
+      "runSeed": "#C6ACFD04",
+      "tracks": [
+        "assets/music/bgm06.mp3",
+        "assets/music/bgm01.mp3",
+        "assets/music/bgm02.mp3",
+        "assets/music/bgm23.mp3",
+        "assets/music/bgm29.mp3",
+        "assets/music/bgm14.mp3",
+        "assets/music/bgm25.mp3",
+        "assets/music/bgm26.mp3",
+        "assets/music/bgm16.mp3",
+        "assets/music/titlebgm.mp3",
+        "assets/music/bgm18.mp3",
+        "assets/music/hiscore.mp3"
+      ],
+      "branches": [
+        "medieval_mothgoblet",
+        "rooftops_passages",
+        "tudor_possession",
+        "enlightenment_map",
+        "false_exo_deep",
+        "false_exo_height",
+        "victorian_blackmire",
+        "exterior_overworld",
+        "mastery_completion"
+      ],
+      "mp4_16x9": "faithfulorfickle_Gameplay v12.30 - Y8 Itch GameJolt 1280 x 720.mp4",
+      "mp4_4x3": "faithfulorfickle_Gameplay v12.30 - Y8 960 x 720.mp4",
+      "contactSheet": "D:\\Dps phaser projects\\Faithful or Fickle latest-ver-only\\_out\\storeart-v12_30-1795482996006\\contact_sheet.jpg",
+      "musicHud": "#music-hud 12/12 visible & 12/12 1:1 locked (32/32 Master DB verified)",
+      "visualInspection": "Pending immediate visual contact-sheet + action-still inspection",
+      "notes": "Utility v0.20 (metroidvania_stretch, v12.30): 100% 32/32 Master DB cross-indexed Music System + zero HUD/dialogue/attract overlaps + purposeful objective-solving AI (needs=2, concerns=3, folk=7, kills=0, shots=19, claws=118, spells=22, score=725,120)."
+    }
+  ]
+}

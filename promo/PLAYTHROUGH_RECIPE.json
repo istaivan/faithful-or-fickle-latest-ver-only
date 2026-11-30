@@ -1,0 +1,34 @@
+{
+  "schema": "dps-playthrough-recipe/v1",
+  "game": "Faithful or Fickle",
+  "slug": "FaithfulOrFickle",
+  "version": "12.24",
+  "genre": "metroidvania_stretch",
+  "engine": "HTML5 Canvas",
+  "entry": "live/index.html",
+  "recorder": "tools/record_take.mjs",
+  "musicHud": {
+    "selector": "#music-hud",
+    "titleSelector": "#track-title",
+    "tracksCount": 32,
+    "v1224Controls": ["#music-shuffle", "#music-volume", "#sfx-volume"]
+  },
+  "controls": {
+    "move": "ArrowLeft/ArrowRight or A/D",
+    "jump": "ArrowUp / W",
+    "stretchAndCeilingCling": "ShiftLeft",
+    "clawCombo": "J / X",
+    "castSpell": "K / Z",
+    "cycleSpells": "Q / E",
+    "oddPassages": "W / S near passage",
+    "estateMap": "Tab",
+    "commandReference": "C",
+    "library": "L"
+  },
+  "presets": {
+    "full_5min_300s": {
+      "secs": 300,
+      "waypoints": 12
+    }
+  }
+}

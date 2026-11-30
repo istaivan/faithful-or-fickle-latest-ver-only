@@ -1,0 +1,15 @@
+- **Project Summary**: A 2D Metroidvania where you play as a stretchy cat Familiar serving an incompetent British Lord. Spans eras from 1400s to 1900s.
+- **Core Loop**: Explore the manor, use the Stretch mechanic to reach high items/platforms, avoid horror enemies, and survive random Master Possession windows that mess with your controls.
+- **Key Modules**:
+  - `main.js`: Contains the game engine, `Familiar` (player), `Enemy`, `Level`, and UI logic.
+  - `index.html`: Houses the UI overlay for dialogues and health/stretch meters.
+- **Assets**:
+  - `assets/familiar-sprite.webp`: Player sprite.
+  - `assets/medieval-manor-bg.webp` & `assets/victorian-manor-bg.webp`: Backgrounds.
+  - `assets/audio/manor-theme.mp3`: Main background music.
+- **Controls**:
+  - `WASD` or `Arrow Keys`: Move & Jump.
+  - `Shift`: Stretch body (consumes Stretch Power).
+  - `Space`: Jump.
+- **Status**: Validated and runtime smoke test passed.
+- **Roadmap Discipline**: `ROADMAP.md` is the living project roadmap and external handoff source of truth. Update it after every interaction that changes code, assets, design direction, or deferred tasks.
